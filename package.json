@@ -1,0 +1,16 @@
+{
+  "name": "1point3acres-daily-checkin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "checkin": "node src/checkin.js",
+    "checkin:headed": "HEADLESS=false node src/checkin.js",
+    "checkin:headless": "HEADLESS=true node src/checkin.js",
+    "remind": "node src/remind-checkin.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "playwright": "^1.49.1"
+  }
+}

@@ -1,0 +1,8 @@
+# Put your answer file here, or replace this file with your txt.
+#
+# Supported formats:
+# question text = answer text
+# question text<TAB>answer text
+#
+# Example:
+# 一亩三分地成立于哪一年？ = 2009
